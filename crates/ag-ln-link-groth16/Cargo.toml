@@ -1,0 +1,25 @@
+[package]
+name = "ag-ln-link-groth16"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-crypto.workspace = true
+ark-circom.workspace = true
+ark-bn254-06 = { package = "ark-bn254", version = "0.6.0" }
+ark-ff-06 = { package = "ark-ff", version = "0.6.0" }
+ark-groth16-06 = { package = "ark-groth16", version = "0.6.0" }
+ark-serialize-06 = { package = "ark-serialize", version = "0.6.0" }
+ark-std-06 = { package = "ark-std", version = "0.6.0" }
+hex.workspace = true
+k256.workspace = true
+rand_core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

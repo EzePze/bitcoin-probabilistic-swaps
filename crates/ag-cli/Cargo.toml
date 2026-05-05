@@ -1,0 +1,19 @@
+[package]
+name = "ag-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-chain.workspace = true
+ag-crypto.workspace = true
+ag-integration = { path = "../ag-integration" }
+ag-lightning = { path = "../ag-lightning" }
+bitcoin.workspace = true
+clap.workspace = true
+rand_core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing-subscriber.workspace = true

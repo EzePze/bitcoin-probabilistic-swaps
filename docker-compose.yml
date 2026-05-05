@@ -1,0 +1,40 @@
+services:
+  bitcoind:
+    image: bitcoin/bitcoin:30.2
+    container_name: altruistic-gambling-bitcoind
+    restart: unless-stopped
+    ports:
+      - "18443:18443"
+      - "18444:18444"
+    volumes:
+      - ./docker/bitcoin-data:/home/bitcoin/.bitcoin
+    command:
+      - -regtest=1
+      - -server=1
+      - -txindex=1
+      - -fallbackfee=0.0002
+      - -rpcbind=0.0.0.0
+      - -rpcallowip=0.0.0.0/0
+      - -rpcuser=user
+      - -rpcpassword=pass
+      - -wallet=ag-faucet
+      - -printtoconsole=1
+  bitcoind-testnet4:
+    image: bitcoin/bitcoin:30.2
+    container_name: altruistic-gambling-bitcoind-testnet4
+    restart: unless-stopped
+    ports:
+      - "48332:48332"
+      - "48333:48333"
+    volumes:
+      - ./docker/bitcoin-testnet4-data:/home/bitcoin/.bitcoin
+    command:
+      - -testnet4=1
+      - -server=1
+      - -prune=550
+      - -fallbackfee=0.0002
+      - -rpcbind=0.0.0.0
+      - -rpcallowip=0.0.0.0/0
+      - -rpcuser=user
+      - -rpcpassword=pass
+      - -printtoconsole=1

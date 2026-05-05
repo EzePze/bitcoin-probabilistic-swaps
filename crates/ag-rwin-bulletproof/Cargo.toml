@@ -1,0 +1,24 @@
+[package]
+name = "ag-rwin-bulletproof"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-crypto.workspace = true
+ag-rwin-core.workspace = true
+ark-bulletproofs.workspace = true
+ark-ec = "0.4.0"
+ark-ff = "0.4.0"
+ark-secp256k1 = "0.4.0"
+ark-secq256k1 = "0.4.0"
+k256.workspace = true
+merlin.workspace = true
+once_cell.workspace = true
+rand_core.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+rand_chacha.workspace = true

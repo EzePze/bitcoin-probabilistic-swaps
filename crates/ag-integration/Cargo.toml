@@ -1,0 +1,22 @@
+[package]
+name = "ag-integration"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-chain.workspace = true
+ag-crypto.workspace = true
+ag-proof.workspace = true
+ag-protocol.workspace = true
+bitcoin.workspace = true
+bitcoincore-rpc.workspace = true
+k256.workspace = true
+rand_chacha.workspace = true
+rand_core.workspace = true
+rayon.workspace = true
+serde.workspace = true
+tempfile.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

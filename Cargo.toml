@@ -1,0 +1,68 @@
+[workspace]
+members = [
+    "crates/ag-crypto",
+    "crates/ag-proof",
+    "crates/ag-rwin-core",
+    "crates/ag-rwin-bulletproof",
+    "crates/ag-chain",
+    "crates/ag-protocol",
+    "crates/ag-lightning",
+    "crates/ag-ln-link-groth16",
+    "crates/ag-cli",
+    "crates/ag-bench",
+    "crates/ag-integration",
+    "crates/ag-crosschain-demo",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://anonymous.4open.science/r/altruistic-gambling-674B"
+
+[workspace.dependencies]
+ag-chain = { path = "crates/ag-chain" }
+ag-crypto = { path = "crates/ag-crypto" }
+ag-ln-link-groth16 = { path = "crates/ag-ln-link-groth16" }
+ag-proof = { path = "crates/ag-proof" }
+ag-protocol = { path = "crates/ag-protocol" }
+ag-rwin-core = { path = "crates/ag-rwin-core" }
+ag-rwin-bulletproof = { path = "crates/ag-rwin-bulletproof" }
+
+ark-bn254 = "0.5.0"
+ark-bulletproofs = "4.1.1"
+ark-circom = "0.6.0"
+ark-ec = "0.5.0"
+ark-ff = "0.5.0"
+ark-secp256k1 = "0.5.0"
+ark-serialize = "0.5.0"
+bech32 = "0.11.1"
+bitcoin = { version = "0.32.5", features = ["serde", "rand-std"] }
+bitcoincore-rpc = "0.19.0"
+bincode = "1.3.3"
+ciborium = "0.2.2"
+clap = { version = "4.5.40", features = ["derive"] }
+hex = "0.4.3"
+k256 = { version = "0.13.4", features = ["arithmetic", "schnorr", "serde", "expose-field", "hash2curve"] }
+ldk-node = "0.7.0"
+merlin = "3.0.0"
+num-bigint = "0.4.6"
+once_cell = "1.21.3"
+rand_chacha = "0.3.1"
+rand_core = { version = "0.6.4", features = ["getrandom"] }
+rayon = "1.11.0"
+rusqlite = { version = "0.31.0", features = ["bundled", "serde_json"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+sha2 = "0.10.9"
+tempfile = "3.23.0"
+thiserror = "2.0.17"
+tokio = { version = "1.50.0", features = ["macros", "rt-multi-thread", "sync", "time"] }
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.20", features = ["fmt", "env-filter"] }
+zeroize = { version = "1.8.2", features = ["derive"] }
+
+[profile.release]
+codegen-units = 1
+lto = "thin"

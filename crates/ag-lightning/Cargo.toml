@@ -1,0 +1,19 @@
+[package]
+name = "ag-lightning"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-chain.workspace = true
+ag-crypto.workspace = true
+ag-integration = { path = "../ag-integration" }
+ag-proof.workspace = true
+bitcoin.workspace = true
+bitcoincore-rpc.workspace = true
+hex.workspace = true
+ldk-node.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

@@ -1,0 +1,19 @@
+[package]
+name = "ag-proof"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-crypto.workspace = true
+ag-ln-link-groth16.workspace = true
+ag-rwin-bulletproof.workspace = true
+ag-rwin-core.workspace = true
+hex.workspace = true
+k256.workspace = true
+merlin.workspace = true
+once_cell.workspace = true
+rand_core.workspace = true
+serde.workspace = true
+thiserror.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "ag-chain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-crypto.workspace = true
+bitcoin.workspace = true
+bitcoincore-rpc.workspace = true
+k256.workspace = true
+rand_core.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

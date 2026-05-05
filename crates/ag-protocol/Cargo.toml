@@ -1,0 +1,21 @@
+[package]
+name = "ag-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-chain.workspace = true
+ag-crypto.workspace = true
+ag-proof.workspace = true
+ag-rwin-core.workspace = true
+ciborium.workspace = true
+hex.workspace = true
+k256.workspace = true
+rand_core.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+tempfile.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

@@ -1,0 +1,16 @@
+function,time_ms
+Gamma_DL.prove,0.060
+Gamma_DL.verify,0.103
+OPRF.Request,0.064
+OPRF.BlindEval,0.043
+OPRF.Finalize,0.109
+OPRF.Eval,0.118
+Pi_Enc.enc,0.091
+Pi_Enc.dec,0.050
+Pi.prove(R_Enc),0.300
+Pi.verify(R_Enc),0.359
+Gamma_pSign,0.120
+pVrfy,0.145
+Adapt,0.287
+Extract,0.043
+Vrfy,0.101

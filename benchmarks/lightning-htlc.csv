@@ -1,0 +1,8 @@
+metric,value,unit
+precompute_total,21.96,s
+channel_setup,0.35,s
+online_htlc_total,1.30,s
+online_htlc_per_round,0.43,s
+rounds,3,count
+groth16_link_proof_size,128,bytes
+public_statement_size,65,bytes

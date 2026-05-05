@@ -1,0 +1,21 @@
+[package]
+name = "ag-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ag-crypto.workspace = true
+ag-integration = { path = "../ag-integration" }
+ag-proof.workspace = true
+ag-protocol.workspace = true
+ag-rwin-bulletproof.workspace = true
+clap.workspace = true
+k256.workspace = true
+rand_chacha.workspace = true
+rand_core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+thiserror.workspace = true
